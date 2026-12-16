@@ -125,3 +125,25 @@ img {
 	border: 4px solid #38bdf8;
 	margin-bottom: 20px;
 }
+
+.contato {
+	text-align: center;
+	padding: 40px 20px;
+
+}
+
+botoes-contato {
+	display: flex;
+	justify-content: center;
+	gap: 15px;
+	margin-top: 20px;
+}
+
+.botao-contato {
+	background-color: #2563eb;
+	color: white;
+	padding: 12px 24px;
+	border-radius: 8px;
+	text-decoration: none;
+	font-weight: bold;
+}
