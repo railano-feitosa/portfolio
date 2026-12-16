@@ -168,3 +168,26 @@ nav a:hover {
     background-color: #38bdf8;
     transform: translateY(-3px);
 }
+#habilidades ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+}
+
+#habilidades li {
+    background-color: rgba(56, 189, 248, 0.15);
+    border: 1px solid #38bdf8;
+    color: #e2e8f0;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+#habilidades li:hover {
+    background-color: rgba(56, 189, 248, 0.35);
+    transform: translateY(-3px);
+}
