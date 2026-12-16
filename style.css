@@ -148,3 +148,23 @@ botoes-contato {
 	text-decoration: none;
 	font-weight: bold;
 }
+html {
+    scroll-behavior: smooth;
+}
+
+nav a {
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.botao-contato {
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.botao-contato:hover {
+    background-color: #38bdf8;
+    transform: translateY(-3px);
+}
