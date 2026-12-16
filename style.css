@@ -191,3 +191,26 @@ nav a:hover {
     background-color: rgba(56, 189, 248, 0.35);
     transform: translateY(-3px);
 }
+#projetos article {
+    transition: transform 0.3s;
+}
+
+#projetos article:hover {
+    transform: translateY(-5px);
+}
+
+.botao-projeto {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.botao-projeto:hover {
+    background-color: #38bdf8;
+}
